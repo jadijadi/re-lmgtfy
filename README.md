@@ -23,3 +23,8 @@ $ echo "how to srite bash script?" | bmbgk
 $ bmbgk
  Text: how to srite bash script?
 ```
+
+Example Output :
+```
+Your Link: http://bmbgk.ir/?q=how%20to%20srite%20bash%20script%3f
+```
