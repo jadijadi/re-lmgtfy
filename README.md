@@ -17,14 +17,14 @@ $ chmod +x $bmbgk_path
 
 Use :
 ```
-$ bmbgk how to srite bash script?
-$ bmbgk <<< "how to srite bash script?"
-$ echo "how to srite bash script?" | bmbgk
+$ bmbgk how to write bash script?
+$ bmbgk <<< "how to write bash script?"
+$ echo "how to write bash script?" | bmbgk
 $ bmbgk
- Text: how to srite bash script?
+ Text: how to write bash script?
 ```
 
 Example Output :
 ```
-Your Link: http://bmbgk.ir/?q=how%20to%20srite%20bash%20script%3f
+Your Link: http://bmbgk.ir/?q=how%20to%20write%20bash%20script%3f
 ```
