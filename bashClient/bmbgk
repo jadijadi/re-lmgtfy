@@ -1,5 +1,30 @@
-#!/bin/bash 
-user_search=$*
+#!/usr/bin/env bash
+
+urlencode() {
+  local string="$1"
+  local length="${#string}"
+  local index=0
+
+  while [ $index -lt $length ]; do
+    local char="${string:index:1}"
+    
+    case $char in
+      [a-zA-Z0-9.~_-]) printf "$char" ;;
+      *) printf "$char" | xxd -p -c1 | while read hx; do printf '%%%s' "$hx"; done ;;
+    esac
+    
+    index=$((index + 1))
+  done
+}
+
+if [ -n "$*" ]; then
+  user_search=$*
+elif [ -t 0 ]; then
+  read -p "Text: " user_search
+else
+  user_search=$(cat -)
+fi
+
 query='http://bmbgk.ir/?q='
-generate_search=$( echo "$user_search" | tr ' ' '+' )
-echo "Your Link: " $query$generate_search
+generate_search=$(urlencode "$user_search")
+echo "Your Link: "$query$generate_search

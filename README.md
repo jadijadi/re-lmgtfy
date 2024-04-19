@@ -6,8 +6,25 @@ originally forked from re-lmgtfy but commpletely replace by another script
 
 
 ## Use Bmbgk in bash
-```bash
-$ git clone https://github.com/kiahamedi/re-lmgtfy.git
-$ cp re-lmgtfy/bashClient/bmbgk /usr/local/bin/
-$ bmbgk how to srite bash script?
+
+Install :
+```
+$ bmbgk_source="https://raw.githubusercontent.com/jadijadi/re-lmgtfy/gh-pages/bashClient/bmbgk"
+$ bmbgk_path=$(which bash | sed 's/bash/bmbgk/g')
+$ curl -o $bmbgk_path -s $bmbgk_source
+$ chmod +x $bmbgk_path
+```
+
+Use :
+```
+$ bmbgk how to write bash script?
+$ bmbgk <<< "how to write bash script?"
+$ echo "how to write bash script?" | bmbgk
+$ bmbgk
+ Text: how to write bash script?
+```
+
+Example Output :
+```
+Your Link: http://bmbgk.ir/?q=how%20to%20write%20bash%20script%3f
 ```
